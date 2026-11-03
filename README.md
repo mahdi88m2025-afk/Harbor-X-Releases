@@ -6,7 +6,7 @@
 
 <p align="center">
 <a href="#download-harbor-x"><img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-172b46?style=flat-square&amp;logo=windows&amp;logoColor=white"></a>
-<a href="https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/tag/v0.9.26"><img alt="Version 0.9.26" src="https://img.shields.io/badge/version-0.9.26-238dff?style=flat-square"></a>
+<a href="https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/tag/v0.9.27"><img alt="Version 0.9.27" src="https://img.shields.io/badge/version-0.9.27-238dff?style=flat-square"></a>
 <a href="#updates"><img alt="Tauri signature-verified updates" src="https://img.shields.io/badge/updates-signature--verified-196e8c?style=flat-square"></a>
 <a href="#open-source--licenses"><img alt="Component-specific licences" src="https://img.shields.io/badge/licenses-per--component-34455b?style=flat-square"></a>
 </p>
@@ -71,9 +71,9 @@ These are genuine captures of the 0.9.26 interface from an isolated showcase bui
 
 ## Download Harbor X
 
-### [Download Harbor X 0.9.26 — Windows x64](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/download/v0.9.26/Harbor-X-Setup-0.9.26.exe)
+### [Download Harbor X 0.9.27 — Windows x64](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/download/v0.9.27/Harbor-X-Setup-0.9.27.exe)
 
-[Latest release](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/latest) · [Open 0.9.26](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/tag/v0.9.26) · [All releases](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases)
+[Latest release](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/latest) · [Open 0.9.27](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/tag/v0.9.27) · [All releases](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases)
 
 Most users need **only the Setup.exe**. The source archives, public update key and signature/checksum files are provided for source access, licence compliance and verification; they are not additional programs you need to install.
 
@@ -115,9 +115,9 @@ A Beta selector exists, but a production Beta release is not being advertised wi
 
 Harbor X is based on Harbor; original Harbor copyright and MIT notices are preserved. The selected application/media combination and independently licensed components retain their applicable GPL/LGPL/MIT/BSD/ISC/Apache/MPL/OFL/PSF and other terms. This is not a claim that all bundled components are under a single MIT licence.
 
-Matching, sanitized source archives and build instructions are available alongside the binary in each approved release. See [SOURCE-DELIVERY.md](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/download/v0.9.26/SOURCE-DELIVERY.md), the two source ZIPs, and the installed `licenses` directory. Recipient source, modification and redistribution rights remain intact; intended use by friends does not remove those rights.
+Matching, sanitized source archives and build instructions are available alongside the binary in each approved release. See [SOURCE-DELIVERY.md](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/download/v0.9.27/SOURCE-DELIVERY.md), the two source ZIPs, and the installed `licenses` directory. Recipient source, modification and redistribution rights remain intact; intended use by friends does not remove those rights.
 
-[Application source & build instructions](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/download/v0.9.26/Harbor-X-0.9.26-Application-Source.zip) · [Dependency source archives](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/download/v0.9.26/Harbor-X-0.9.26-Dependency-Sources.zip). Use these named release assets for the matching sources; GitHub's automatic **Source code** archives contain this presentation repository only.
+[Application source & build instructions](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/download/v0.9.27/Harbor-X-0.9.27-Application-Source.zip) · [Dependency source archives](https://github.com/mahdi88m2025-afk/Harbor-X-Releases/releases/download/v0.9.27/Harbor-X-0.9.27-Dependency-Sources.zip). Use these named release assets for the matching sources; GitHub's automatic **Source code** archives contain this presentation repository only.
 
 The private development repository and its history are separate from the published corresponding-source delivery. No user profile, signing private key or passphrase is included in this public repository or release.
 
